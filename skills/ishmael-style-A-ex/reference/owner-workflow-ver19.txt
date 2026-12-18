@@ -1,0 +1,21 @@
+[Owner's own document "ขั้นตอนการตัดคลิป.txt" — verbatim except the style name, which the owner ordered changed to "Ishmael" on 2026-11-22. Interpretation lives in SKILL.md]
+
+ขั้นตอนใน capcut
+1. สั่งสร้างคำบรรยายอัตโนมัติ (ไม่ใช่สร้างด้วย AI)
+2. สั่งลบพื้นหลังออกอัตโนมัติ
+3. import วิดีโอเดิมทับ แล้วใส่ filers
+4. export (1) .txt (2) วิดีโอ filtered (3) วิดีโอ filtered ที่ removed background
+
+ขั้นตอนใน chat GPT
+5. ไปที่ chat GPT --> โยน .txt ให้เขาโดยเขียน prompt "ช่วยสร้าง prompt สำหรับเจน video AI ให้ผมตามเนื้อหาของคลิปนี้ คลิปละ 10 วินาที 15 คลิป (ขอคลิปละรูปภาพพอ)"
+6. เอา prompt ที่ได้ออกมาไปใส่เป็น prompt ของ chat GPT อีกครั้ง เพื่อเจนภาพออกเป็น 15 ภาพ --> กรณี chat GPT ไม่เจนภาพประกอบ prompt มาให้ด้วย
+7. เซฟรูปภาพลง F:\Download com Reborn\Backup วิดีโอ\อิสมาอีล\project advanced\clip X\image ให้ครบ 15 ภาพ --> อย่าลืมเรียงลำดับด้วย
+8. สั่ง chat GPT "ช่วยสร้าง title ของวิดีโอนี้เป็น .png โดยมีพื้นหลังเป็น transparent ให้หน่อย ขอใช้ฟอนท์ IBM Plex Sans Thai และไม่มีตัวเอียงเลย --> ขอดีไซน์ทางการ แนววิชาการ และให้คลีนสะอาดที่สุด" --> save title ไว้
+
+ขั้นตอนใน claude
+9. สั่ง claude "เข้าถึงวิดีโอ F:\Download com Reborn\Backup วิดีโอ\อิสมาอีล\project advanced\clip X และเข้าถึงรูปภาพใน F:\Download com Reborn\Backup วิดีโอ\อิสมาอีล\project advanced\clip X\image จากนั้นทำคลิปด้วย vox style (แบบไม่มี circle) จากวิดีโอนี้ ใส่ซับ แล้ว render ด้วย HyperFrame ตาม prompt ที่ตรงกับเลขคลิป" --> ระวัง!! อย่าลืมแก้ค่า X
+10. ใส่ title และ phone เหนือ scrim --> อย่าลืมจัดกลุ่มเดียวกัน และให้คงอยู่ 10 วินาทีแรกพอ
+11. ใช้เสียง "click" จาก https://www.youtube.com/watch?v=NEf0l75Etdw ในทุกที่ที่มี "คำเน้น"
+12. แก้ไขจนจุใจ --> render
+
+ver.19 Ishmael-style : กิน (ไม่เกิน) 10% tokens , 70+110=180 นาทีต่อคลิป

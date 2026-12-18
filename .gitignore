@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.bak*
+.env
+.ishmael-style-A-ex.env
+node_modules/
+*.log

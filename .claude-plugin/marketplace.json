@@ -1,0 +1,11 @@
+{
+  "name": "ishmael-style-A-ex-marketplace",
+  "owner": { "name": "ishmael-style-A-ex" },
+  "plugins": [
+    {
+      "name": "ishmael-style-A-ex",
+      "source": "./",
+      "description": "High-spec style A: Vox-style vertical Thai talking-head explainer clips with Z-Image stills animated by WAN 2.2 (NVIDIA GPU required; skill: ishmael-style-A-ex)."
+    }
+  ]
+}

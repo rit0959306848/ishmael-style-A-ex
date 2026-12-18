@@ -1,0 +1,7 @@
+{
+  "name": "ishmael-style-A-ex",
+  "version": "2.5.0",
+  "license": "MIT",
+  "description": "High-spec edition of style A (needs an NVIDIA GPU, recommended RTX 5090 32 GB): Vox-style vertical (1080x1920) Thai talking-head explainer clips with stills made by Z-Image Turbo and each still animated into its own 4-second video by WAN 2.2. Keyed speaker, red kinetic keywords, word-timed captions, click SFX, voice clean-up, RVM matting. HyperFrames based.",
+  "keywords": ["video", "thai", "hyperframes", "vox-style", "captions", "talking-head", "z-image", "wan", "gpu"]
+}
